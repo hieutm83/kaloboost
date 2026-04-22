@@ -1,0 +1,43 @@
+{
+   "background": {
+      "service_worker": "service-worker-loader.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "css": [ "assets/index.fb231a68.css", "assets/main.6f1a8709.css" ],
+      "js": [ "assets/main.tsx-loader.99b9c237.js" ],
+      "matches": [ "https://affiliate-us.tiktok.com/*", "https://affiliate.tiktok.com/*", "https://proboost.microdata-inc.com/*", "https://affiliate.tiktokglobalshop.com/*", "https://seller-mx.tiktok.com/*", "https://seller-uk.tiktok.com/*", "https://seller-it.tiktok.com/*", "https://seller-fr.tiktok.com/*", "https://seller-vn.tiktok.com/*", "https://seller-us.tiktok.com/*", "https://seller.us.tiktokglobalshop.com/*", "https://seller-id.tokopedia.com/*", "https://seller-sg.tiktok.com/*", "https://affiliate-id.tokopedia.com/*", "https://seller-es.tiktok.com/*", "https://seller-de.tiktok.com/*", "https://seller-my.tiktok.com/*", "https://seller-ph.tiktok.com/*", "https://seller-th.tiktok.com/*", "https://seller-br.tiktok.com/*", "https://seller-jp.tiktok.com/*", "https://accounts.google.com/*", "https://partner.us.tiktokshop.com/*", "https://affiliate.tiktokshopglobalselling.com/*", "https://seller.tiktokshopglobalselling.com/*", "https://seller.us.tiktokshopglobalselling.com/*" ],
+      "media": [  ]
+   }, {
+      "js": [ "assets/kalodata.ts.366d5380.js" ],
+      "matches": [ "https://www.kalodata.com/*", "https://staging.kalodata.com/*" ],
+      "media": [  ],
+      "run_at": "document_start"
+   } ],
+   "host_permissions": [ "https://pre-cem.microdata-inc.com/*", "https://proboost.microdata-inc.com/*", "https://pre-kaloboost.proboost.ai/*", "https://kol.proboost.ai/*", "https://pre-kb.proboost.ai/*", "https://kaloboost.proboost.ai/*", "http://192.168.20.58:8085/*", "http://47.236.178.9:5891/*", "https://*.tiktok.com/*", "https://*.tiktokglobalshop.com/*", "http://192.168.20.176:8080/*", "http://pre-boost-engine.microdata-inc.com/*", "https://pre-boost-engine.microdata-inc.com/*", "https://www.google-analytics.com/", "https://autoboost.microdata-inc.com/*", "https://translate.microdata-inc.com/*" ],
+   "icons": {
+      "128": "logo128.png",
+      "16": "logo16.png",
+      "32": "logo32.png",
+      "48": "logo48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsxj455m5L7yei2jR+rmrS7FxJ9zzzR59rri/er1Nqplb4tyopjqdDcJHP44LN0Ut/jloxD9CEgxhRxeuUeicZf1NUrHhIWfILYjCvovlYl6QcmV1g4vfUzywWGPODkAQJ2EJ8x5cDpTyvWcuAaPoUh+I8J2Ez9+fQvi7H7sxvd8AReVnAu+//GI4Ctp+tsi4MjtOPrIR7m3HxXj+JjWFFVidAObIH86w6iwIOpHee/eYAKuOZseie7XLfIhQ6INUIA1tJSXHZ1GwG04ODppznea27WpDpnshtPWTNs6wNhMNu8GfGiGLytwf6azb8+1ZpCvES1JqFmv6nK3PSaA3UwIDAQAB",
+   "manifest_version": 3,
+   "name": "Kaloboost",
+   "permissions": [ "storage", "downloads", "identity", "activeTab" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.2.3",
+   "web_accessible_resources": [ {
+      "matches": [ "https://accounts.google.com/*", "https://affiliate-id.tokopedia.com/*", "https://affiliate-us.tiktok.com/*", "https://affiliate.tiktok.com/*", "https://affiliate.tiktokglobalshop.com/*", "https://affiliate.tiktokshopglobalselling.com/*", "https://partner.us.tiktokshop.com/*", "https://proboost.microdata-inc.com/*", "https://seller-br.tiktok.com/*", "https://seller-de.tiktok.com/*", "https://seller-es.tiktok.com/*", "https://seller-fr.tiktok.com/*", "https://seller-id.tokopedia.com/*", "https://seller-it.tiktok.com/*", "https://seller-mx.tiktok.com/*", "https://seller-my.tiktok.com/*", "https://seller-ph.tiktok.com/*", "https://seller-sg.tiktok.com/*", "https://seller-th.tiktok.com/*", "https://seller-uk.tiktok.com/*", "https://seller-us.tiktok.com/*", "https://seller-vn.tiktok.com/*", "https://seller.tiktokshopglobalselling.com/*", "https://seller.us.tiktokglobalshop.com/*", "https://seller.us.tiktokshopglobalselling.com/*", "https://staging.kalodata.com/*", "https://www.kalodata.com/*" ],
+      "resources": [ "**/*", "*" ],
+      "use_dynamic_url": false
+   }, {
+      "matches": [ "https://accounts.google.com/*", "https://affiliate-id.tokopedia.com/*", "https://affiliate-us.tiktok.com/*", "https://affiliate.tiktok.com/*", "https://affiliate.tiktokglobalshop.com/*", "https://affiliate.tiktokshopglobalselling.com/*", "https://partner.us.tiktokshop.com/*", "https://proboost.microdata-inc.com/*", "https://seller-br.tiktok.com/*", "https://seller-de.tiktok.com/*", "https://seller-es.tiktok.com/*", "https://seller-fr.tiktok.com/*", "https://seller-id.tokopedia.com/*", "https://seller-it.tiktok.com/*", "https://seller-jp.tiktok.com/*", "https://seller-mx.tiktok.com/*", "https://seller-my.tiktok.com/*", "https://seller-ph.tiktok.com/*", "https://seller-sg.tiktok.com/*", "https://seller-th.tiktok.com/*", "https://seller-uk.tiktok.com/*", "https://seller-us.tiktok.com/*", "https://seller-vn.tiktok.com/*", "https://seller.tiktokshopglobalselling.com/*", "https://seller.us.tiktokglobalshop.com/*", "https://seller.us.tiktokshopglobalselling.com/*" ],
+      "resources": [ "assets/index.a6f4f78f.js", "assets/lodash.96c7245e.js", "assets/_commonjsHelpers.b8add541.js", "assets/index.min.07e91c28.js", "assets/index.min.ac0c296e.js", "assets/index.min.d1e5c61f.js", "assets/main.tsx.edd7ddf1.js" ],
+      "use_dynamic_url": false
+   }, {
+      "matches": [ "https://staging.kalodata.com/*", "https://www.kalodata.com/*" ],
+      "resources": [ "assets/kalodata.ts.366d5380.js" ],
+      "use_dynamic_url": false
+   } ]
+}
